@@ -83,3 +83,5 @@ allocation guard interposes glibc allocation calls made inside the shared
 FFmpeg libraries, beyond Rust-only allocation tracking.
 Project sources and release metadata are hosted at
 <https://github.com/cpeter1207/rptadv-samplerate-adapter>.
+
+This project is licensed under GPL-2.0-or-later. See [COPYING](COPYING).
